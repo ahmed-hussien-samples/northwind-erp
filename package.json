@@ -1,0 +1,9 @@
+{
+  "name": "northwind-erp-sample",
+  "version": "1.0.0",
+  "description": "Sample ERP: inventory, sales, purchasing, invoicing, HR, reports, roles. Demo data only.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.5" },
+  "scripts": { "start": "node --no-warnings server.js", "test": "node --no-warnings test/smoke.js" }
+}
