@@ -6,7 +6,7 @@ A portfolio sample. Northwind is a made-up company and every record is generated
 
 **Business rules enforced on the server:** confirming a sales order checks stock, deducts it and creates the invoice in one transaction; receiving a purchase order adds stock and updates cost; no double confirm or receive; overpayment blocked; stock cannot go negative; each role only sees and edits its own modules (checked in the API, not just hidden in the UI).
 
-**UI:** React 18 + TypeScript + Vite + Tailwind CSS v4 with shadcn/ui-style components (Radix primitives). Mobile first, light and dark theme, English and Arabic with full RTL, solid colours only. Logo: a four-blade pinwheel (wind, and the four core modules turning together).
+**UI:** React 18 + TypeScript + Vite + Tailwind CSS v4 with shadcn/ui-style components (Radix primitives). Mobile first, light and dark theme, English and Arabic with full RTL, solid colours only. Logo: an N whose right stem turns into an arrow pointing north (Northwind, and growth).
 
 ## Run locally
 Needs Node 22.5 or newer. The backend has no dependencies (built-in `node:sqlite`). The built frontend is already in `public/`.
